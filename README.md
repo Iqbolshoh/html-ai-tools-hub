@@ -102,13 +102,13 @@ Add screenshots here:
 1. Clone the repository
 
 ```bash id="ai3"
-git clone https://github.com/Iqbolshoh/ai-tools-hub.git
+git clone https://github.com/Iqbolshoh/html-ai-tools-hub.git
 ```
 
 2. Open project folder
 
 ```bash id="ai4"
-cd ai-tools-hub
+cd html-ai-tools-hub
 ```
 
 3. Run project
