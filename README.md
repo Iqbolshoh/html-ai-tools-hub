@@ -28,13 +28,15 @@ Plain **HTML, CSS and a few lines of JavaScript**. No build step, no framework, 
 ## ✨ Features
 
 - 🧊 **Glassmorphism UI:** translucent header and cards with `backdrop-filter` blur on a deep navy radial gradient.
-- 📌 **Sticky header** with the logo, anchor links to the sections and a gradient "Get Started" button.
-- 🌟 **Gradient hero title** ("Build Smarter with *AI Tools*") with a call-to-action button.
+- 📌 **Sticky header** with the logo, anchor links to the sections and a gradient "Get Started" button that jumps to the plans.
+- 🧭 **Smooth anchor scrolling** that keeps section titles clear of the sticky header.
+- 🌟 **Gradient hero title** ("Build Smarter with *AI Tools*") and an "Explore Tools" button that scrolls to the tools.
 - 🧰 **Four AI tool cards:** AI Writer, AI Image, AI Code and AI Chat, each with a Font Awesome icon.
-- 🎬 **Fade-up reveal:** the tool cards slide up and fade in while you scroll (`script.js`).
+- 🎬 **Fade-up reveal:** the tool cards slide up and fade in as they enter the screen (`IntersectionObserver` in `script.js`); it is switched off for visitors who prefer reduced motion.
 - 🎯 **Hover effects:** cards lift with a cyan glow, buttons scale up, nav links turn cyan.
 - 💰 **Pricing plans:** a Free plan and a highlighted Pro plan with a glowing border.
-- 📱 **Responsive grid:** `auto-fit` columns go from four cards in a row on desktop to one column on phones.
+- 📱 **Responsive:** `auto-fit` columns go from four cards in a row on desktop to one column on phones, and on small screens the header wraps its links onto a second row and the hero title shrinks.
+- 🔤 **Poppins** font from Google Fonts.
 
 ## 📸 Screenshots
 
@@ -72,8 +74,8 @@ Plain **HTML, CSS and a few lines of JavaScript**. No build step, no framework, 
 
 | Section | Anchor | What it shows |
 | --- | --- | --- |
-| 📌 Header | — | Logo, links to Tools / Pricing / About, "Get Started" button |
-| 🌟 Hero | — | Headline, one-line pitch, "Explore Tools" button |
+| 📌 Header | — | Logo, links to Tools / Pricing / About, "Get Started" (→ `#pricing`) |
+| 🌟 Hero | — | Headline, one-line pitch, "Explore Tools" (→ `#tools`) |
 | 🧰 Popular AI Tools | `#tools` | AI Writer, AI Image, AI Code, AI Chat cards |
 | 💰 Pricing Plans | `#pricing` | Free ($0 / month) and Pro ($9.99 / month) |
 | 📄 Footer | `#about` | Copyright line |
@@ -97,22 +99,22 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-An internet connection is needed for the Font Awesome icons (loaded from cdnjs).
+An internet connection is needed for the Font Awesome icons (cdnjs) and the Poppins font (Google Fonts).
 
 ## 🎨 Customizing
 
 - 🎨 **Colors:** the accent gradient is `linear-gradient(45deg, #7b61ff, #00e5ff)` in `style.css` (`.btn`, `.hero span`); the cyan accent is `#00e5ff`.
 - 🧰 **Tools:** copy a `.card` block inside `#tools` in `index.html` and pick any [Font Awesome](https://fontawesome.com/icons) icon.
 - 💰 **Plans:** edit the `.price-card` blocks; add the `premium` class to highlight a plan.
-- 🎬 **Reveal animation:** the start offset (`translateY(50px)`) and duration (`0.6s`) live in `script.js`.
+- 🎬 **Reveal animation:** the start offset (`translateY(50px)`) and duration (`0.6s`) live in the `.card.reveal` rule in `style.css`.
 
 ## 🗂 Structure
 
 ```text
 html-ai-tools-hub/
 ├── index.html      # page markup: header, hero, tools, pricing, footer
-├── style.css       # dark glassmorphism theme and responsive grid
-├── script.js       # fade-up reveal of the tool cards on scroll
+├── style.css       # dark glassmorphism theme, reveal animation, mobile layout
+├── script.js       # fade-up reveal of the tool cards (IntersectionObserver)
 ├── screenshots/    # README images (WebP)
 ├── LICENSE
 └── README.md
@@ -122,8 +124,9 @@ html-ai-tools-hub/
 
 - 🧱 **HTML5** — semantic sections with anchor navigation
 - 🎨 **CSS3** — Flexbox, CSS Grid (`auto-fit` / `minmax`), gradients, `backdrop-filter`, transitions
-- ⚡ **Vanilla JavaScript** — scroll-based reveal animation
+- ⚡ **Vanilla JavaScript** — `IntersectionObserver` reveal animation
 - 🔣 **Font Awesome 6.5** — icons via CDN
+- 🔤 **Google Fonts** — Poppins
 
 ## 🤝 Contributing
 

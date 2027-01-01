@@ -1,22 +1,20 @@
-
-// simple animation
+// Fade-up reveal of the tool cards.
+// Cards already on screen at load are revealed right away; the rest appear
+// as they scroll into view. Without IntersectionObserver they stay visible.
 
 const cards = document.querySelectorAll(".card");
 
-window.addEventListener("scroll", () => {
-  cards.forEach(card => {
-    const top = card.getBoundingClientRect().top;
-    if(top < window.innerHeight){
-      card.style.opacity = 1;
-      card.style.transform = "translateY(0)";
-    }
-  });
-});
+if ("IntersectionObserver" in window) {
+  cards.forEach(card => card.classList.add("reveal"));
 
-// initial state
-cards.forEach(card => {
-  card.style.opacity = 0;
-  card.style.transform = "translateY(50px)";
-  card.style.transition = "0.6s";
-});
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
 
+  cards.forEach(card => observer.observe(card));
+}

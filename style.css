@@ -6,6 +6,10 @@
   font-family:'Poppins', sans-serif;
 }
 
+html{
+  scroll-behavior:smooth;
+}
+
 body{
   background:radial-gradient(circle at top,#0b1026,#050816);
   color:white;
@@ -44,7 +48,11 @@ nav a:hover{
 }
 
 /* BUTTON */
-.btn{
+.btn,
+.price-card button{
+  display:inline-block;
+  text-decoration:none;
+  font-size:15px;
   padding:10px 18px;
   border:none;
   border-radius:25px;
@@ -55,7 +63,8 @@ nav a:hover{
   transition:.3s;
 }
 
-.btn:hover{
+.btn:hover,
+.price-card button:hover{
   transform:scale(1.05);
 }
 
@@ -112,7 +121,20 @@ nav a:hover{
   margin-bottom:10px;
 }
 
-.card:hover{
+/* scroll reveal (classes added by script.js) */
+.card.reveal{
+  opacity:0;
+  transform:translateY(50px);
+  transition:opacity .6s, transform .6s, box-shadow .4s;
+}
+
+.card.reveal.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.card:hover,
+.card.reveal.visible:hover{
   transform:translateY(-10px);
   box-shadow:0 0 25px rgba(0,229,255,0.3);
 }
@@ -153,4 +175,50 @@ footer{
   border-top:1px solid rgba(255,255,255,0.08);
   color:#888;
   margin-top:50px;
+}
+
+/* keep section titles clear of the sticky header on anchor jumps */
+section{
+  scroll-margin-top:80px;
+}
+
+/* MOBILE */
+@media (max-width:600px){
+  header{
+    flex-wrap:wrap;
+    gap:12px;
+    padding:14px 5%;
+  }
+
+  nav{
+    order:3;
+    width:100%;
+    display:flex;
+    justify-content:center;
+  }
+
+  .hero{
+    padding:80px 20px;
+  }
+
+  .hero h1{
+    font-size:2.3rem;
+  }
+
+  .tools,
+  .pricing{
+    padding:60px 5%;
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{
+    scroll-behavior:auto;
+  }
+
+  .card.reveal{
+    opacity:1;
+    transform:none;
+    transition:none;
+  }
 }
