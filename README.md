@@ -1,226 +1,159 @@
-# 🤖 AI Tools Hub
+# 🤖 HTML AI Tools Hub — SaaS Landing Page
 
-AI Tools Hub is a modern and responsive **SaaS landing page** built using **HTML, CSS, and JavaScript**.
-It showcases a futuristic AI platform with tools for writing, coding, designing, and automation.
+A dark, futuristic **landing page for an AI tools platform**. 🚀 It has a sticky glass header, a gradient hero, a grid of four AI tool cards and a two-plan pricing section, all in one page.
 
----
+Plain **HTML, CSS and a few lines of JavaScript**. No build step, no framework, no dependencies to install. ⚡
 
-## 🚀 Live Preview
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1C.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Font%20Awesome-6.5-528DD7.svg?style=for-the-badge&logo=fontawesome&logoColor=white" alt="Font Awesome 6.5">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="MIT License">
+</p>
 
-*(If you deploy it on GitHub Pages, add link here)*
+## 📚 Table of Contents
 
----
+- [✨ Features](#-features)
+- [📸 Screenshots](#-screenshots)
+- [🧭 Page Sections](#-page-sections)
+- [🚀 Getting Started](#-getting-started)
+- [🎨 Customizing](#-customizing)
+- [🗂 Structure](#-structure)
+- [🛠 Tech Stack](#-tech-stack)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [📬 Connect with Me](#-connect-with-me)
 
 ## ✨ Features
 
-* ⚡ Modern SaaS Landing Page Design
-* 🎨 Glassmorphism UI Effects
-* 🤖 AI Tools Showcase Section
-* 💰 Pricing Plans Section
-* 📱 Fully Responsive Layout
-* 🎯 Smooth Hover Animations
-* 🧠 Clean and Minimal UI
-* 🎨 Font Awesome Icons Integration
+- 🧊 **Glassmorphism UI:** translucent header and cards with `backdrop-filter` blur on a deep navy radial gradient.
+- 📌 **Sticky header** with the logo, anchor links to the sections and a gradient "Get Started" button.
+- 🌟 **Gradient hero title** ("Build Smarter with *AI Tools*") with a call-to-action button.
+- 🧰 **Four AI tool cards:** AI Writer, AI Image, AI Code and AI Chat, each with a Font Awesome icon.
+- 🎬 **Fade-up reveal:** the tool cards slide up and fade in while you scroll (`script.js`).
+- 🎯 **Hover effects:** cards lift with a cyan glow, buttons scale up, nav links turn cyan.
+- 💰 **Pricing plans:** a Free plan and a highlighted Pro plan with a glowing border.
+- 📱 **Responsive grid:** `auto-fit` columns go from four cards in a row on desktop to one column on phones.
 
----
+## 📸 Screenshots
 
-## 🛠️ Built With
+### 🖥 Desktop
 
-* HTML5
-* CSS3
-* JavaScript (Vanilla)
-* Font Awesome Icons
+| Home | Tool cards (hover) |
+| :---: | :---: |
+| ![Home on desktop](./screenshots/01-desktop-home.webp) | ![Tool cards with hover glow](./screenshots/02-desktop-tools-hover.webp) |
 
----
+| Pricing (Pro plan hover) | Tablet (768 px) |
+| :---: | :---: |
+| ![Pricing plans](./screenshots/03-desktop-pricing-hover.webp) | ![Tablet view](./screenshots/05-tablet-home.webp) |
 
-## 📂 Project Structure
+<details>
+<summary>🖼 Full desktop page</summary>
 
-```text id="ai1"
-AI-Tools-Hub/
-│
-├── index.html
-├── style.css
-├── script.js
-│
-└── README.md
-```
+![Full desktop page](./screenshots/04-desktop-full.webp)
 
----
+</details>
 
-## 🔥 Sections
+### 📱 Mobile (390 px)
 
-### 🏠 Hero Section
+| Home | Tools | Pricing |
+| :---: | :---: | :---: |
+| ![Mobile home](./screenshots/06-mobile-home.webp) | ![Mobile tools](./screenshots/07-mobile-tools.webp) | ![Mobile pricing](./screenshots/08-mobile-pricing.webp) |
 
-A modern introduction to the AI platform with gradient text and CTA button.
+<details>
+<summary>🖼 Full mobile page</summary>
 
-### 🧠 AI Tools Section
+![Full mobile page](./screenshots/09-mobile-full.webp)
 
-Showcase of main tools:
+</details>
 
-* AI Writer
-* AI Image Generator
-* AI Code Assistant
-* AI Chat Assistant
+## 🧭 Page Sections
 
-### 💰 Pricing Section
+| Section | Anchor | What it shows |
+| --- | --- | --- |
+| 📌 Header | — | Logo, links to Tools / Pricing / About, "Get Started" button |
+| 🌟 Hero | — | Headline, one-line pitch, "Explore Tools" button |
+| 🧰 Popular AI Tools | `#tools` | AI Writer, AI Image, AI Code, AI Chat cards |
+| 💰 Pricing Plans | `#pricing` | Free ($0 / month) and Pro ($9.99 / month) |
+| 📄 Footer | `#about` | Copyright line |
 
-Simple pricing plans:
+> ℹ️ This is a front-end landing page only: there is no backend, and the plan buttons do not take payments.
 
-* Free Plan
-* Pro Plan
+## 🚀 Getting Started
 
-### 📌 Footer
-
-Clean footer with copyright.
-
----
-
-## 🎨 UI Highlights
-
-* Neon gradient buttons
-* Glassmorphism cards
-* Dark futuristic theme
-* Hover animations
-* Clean typography
-
----
-
-## 📸 Preview
-
-Add screenshots here:
-
-```md id="ai2"
-![Home Page](screenshots/home.png)
-![Tools Section](screenshots/tools.png)
-![Pricing](screenshots/pricing.png)
-```
-
----
-
-## ⚙️ How to Run
-
-1. Clone the repository
-
-```bash id="ai3"
+```bash
 git clone https://github.com/Iqbolshoh/html-ai-tools-hub.git
-```
-
-2. Open project folder
-
-```bash id="ai4"
 cd html-ai-tools-hub
 ```
 
-3. Run project
+Then either:
 
-```text id="ai5"
-Open index.html in browser
+- 📂 open `index.html` in your browser, or
+- 🌐 serve the folder locally:
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
 ```
 
----
+An internet connection is needed for the Font Awesome icons (loaded from cdnjs).
 
-## 🚀 Future Improvements
+## 🎨 Customizing
 
-* AI Chat backend integration
-* Real API-based tools
-* Dark/Light mode toggle
-* User authentication system
-* Dashboard version
+- 🎨 **Colors:** the accent gradient is `linear-gradient(45deg, #7b61ff, #00e5ff)` in `style.css` (`.btn`, `.hero span`); the cyan accent is `#00e5ff`.
+- 🧰 **Tools:** copy a `.card` block inside `#tools` in `index.html` and pick any [Font Awesome](https://fontawesome.com/icons) icon.
+- 💰 **Plans:** edit the `.price-card` blocks; add the `premium` class to highlight a plan.
+- 🎬 **Reveal animation:** the start offset (`translateY(50px)`) and duration (`0.6s`) live in `script.js`.
 
----
+## 🗂 Structure
 
-## 👨‍💻 Author
+```text
+html-ai-tools-hub/
+├── index.html      # page markup: header, hero, tools, pricing, footer
+├── style.css       # dark glassmorphism theme and responsive grid
+├── script.js       # fade-up reveal of the tool cards on scroll
+├── screenshots/    # README images (WebP)
+├── LICENSE
+└── README.md
+```
 
-**Iqbolshoh Ilhomjonov**
+## 🛠 Tech Stack
 
-🚀 Full-Stack Developer
-
-🌍 Uzbekistan, Samarqand
-
-🌐 https://iqbolshoh.uz/
-
-💼 Freelancer & Web Developer
-
-📈 4+ Years of Experience Building Modern Websites
-
----
-
-## ⭐ Support
-
-If you like this project, don't forget to leave a star ⭐ on GitHub. Your support helps motivate the development of more open-source projects.
-
-Thank you for visiting this repository!
-
-
-## 📜 License
-
-This project is open-source and available under the **MIT License**.
+- 🧱 **HTML5** — semantic sections with anchor navigation
+- 🎨 **CSS3** — Flexbox, CSS Grid (`auto-fit` / `minmax`), gradients, `backdrop-filter`, transitions
+- ⚡ **Vanilla JavaScript** — scroll-based reveal animation
+- 🔣 **Font Awesome 6.5** — icons via CDN
 
 ## 🤝 Contributing
 
-🎯 Contributions are welcome! If you have suggestions or want to enhance the project, feel free to fork the repository and submit a pull request.
+Ideas and pull requests are welcome! 🎯
+
+1. 🍴 Fork the repository
+2. 🌿 Create a branch: `git checkout -b feature/my-idea`
+3. 💾 Commit your changes: `git commit -m "feat: add my idea"`
+4. 🚀 Push and open a pull request
+
+Some ideas: a testimonials section, a FAQ accordion, a light theme toggle, or a yearly/monthly price switch.
+
+## 📄 License
+
+This project is licensed under the [MIT License](./LICENSE).
 
 ## 📬 Connect with Me
 
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let’s connect! You can reach me on these platforms:
+💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://iqbolshoh.uz" target="_blank">
-          <img src="https://img.icons8.com/color/48/domain.png" 
-               height="40" width="40" alt="Website" title="Website" />
-        </a>
-      </td>
-      <td>
-        <a href="mailto:iilhomjonov777@gmail.com" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/gmail.svg"
-               height="40" width="40" alt="Email" title="Email" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/iqbolshoh" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg"
-               height="40" width="40" alt="GitHub" title="GitHub" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.linkedin.com/in/iqbolshoh/" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/linkedin.svg"
-               height="40" width="40" alt="LinkedIn" title="LinkedIn" />
-        </a>
-      </td>
-      <td>
-        <a href="https://t.me/iqbolshoh_777" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/telegram.svg"
-               height="40" width="40" alt="Telegram" title="Telegram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://wa.me/998997799333" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/whatsapp.svg"
-               height="40" width="40" alt="WhatsApp" title="WhatsApp" />
-        </a>
-      </td>
-      <td>
-        <a href="https://instagram.com/iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-               height="40" width="40" alt="Instagram" title="Instagram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://x.com/iqbolshoh_777" target="_blank">
-          <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
-               height="40" width="40" alt="X" title="X (Twitter)" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.youtube.com/@Iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
-               height="40" width="40" alt="YouTube" title="YouTube" />
-        </a>
-      </td>
-    </tr>
-  </table>
+
+[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iqbolshoh.uz)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iilhomjonov777@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqbolshoh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iqbolshoh)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998997799333)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/998997799333)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iqbolshoh.dev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_dev)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
+
 </div>
